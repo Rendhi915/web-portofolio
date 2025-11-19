@@ -1,6 +1,6 @@
-# John Doe - Civil Engineer Portfolio
+# Portfolio Website
 
-A modern, sleek, and minimal portfolio website for a Civil Engineer, built with Next.js, Tailwind CSS, and Framer Motion.
+A modern, sleek, and minimal portfolio website, built with Next.js, Tailwind CSS, and Framer Motion.
 
 ## 🚀 Features
 
@@ -24,8 +24,8 @@ A modern, sleek, and minimal portfolio website for a Civil Engineer, built with 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/mar-portfolio.git
-   cd mar-portfolio
+   git clone https://github.com/yassnemo/v3-portfolio-website.git
+   cd v3-portfolio-website
    ```
 
 2. **Install dependencies:**
