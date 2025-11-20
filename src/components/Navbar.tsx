@@ -44,7 +44,7 @@ export default function Navbar() {
       >
         <div className="container-padding flex items-center justify-between">
           <Link href="/" className="text-xl font-bold tracking-tighter z-50 relative font-display">
-            Yassine Erradouani
+            Rendhita Dennis Saputra
           </Link>
 
           {/* Desktop Menu */}

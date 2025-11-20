@@ -30,7 +30,7 @@ export default function Contact() {
                 className="flex items-center gap-4 text-xl hover:text-neutral-300 transition-colors"
               >
                 <Mail className="w-6 h-6" />
-                hello@yerradouani.me
+                heloo@inicumaporto.com
               </a>
               <div className="flex gap-6 pt-4">
                 <a href="https://linkedin.com/in/yerradouani" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-white transition-colors">

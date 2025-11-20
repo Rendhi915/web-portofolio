@@ -56,11 +56,14 @@ export default function Hero() {
         >
             <div className="absolute inset-0 bg-neutral-200 dark:bg-neutral-800 rounded-full overflow-hidden border-4 border-white dark:border-neutral-800 shadow-2xl">
                 <Image
-                    src="/me.jpg"
-                    alt="Yassine Erradouani"
+                    src="/aku.jpg"
+                    alt="Rendhita Dennis Saputra"
                     fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 448px"
                     className="object-cover"
                     priority
+                    placeholder="blur"
+                    blurDataURL="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAIAAoDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAv/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwA3gAA//9k="
                 />
             </div>
         </motion.div>
